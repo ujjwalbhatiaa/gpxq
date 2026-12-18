@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gpxq"
+version = "1.0.0"
+description = "GPX track analyser CLI: distance, elevation gain/loss, moving time, pace and splits"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+gpxq = "gpxq:main"
+
+[tool.setuptools]
+py-modules = ["gpxq"]
